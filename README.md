@@ -129,7 +129,7 @@ src/
   collision.js      AABB helpers (bunkers do per-pixel erosion themselves)
   panel.js          settings control panel (DOM overlay)
 environment.yml     conda env for the dev serve (python http.server)
-Dockerfile          nginx:alpine static-serve image
+Dockerfile          nginx-unprivileged static-serve image
 docker-compose.yml  loopback-bound service for Portainer / compose
 LICENSE             MIT
 DISCLAIMER.md       IP / trademark notice
