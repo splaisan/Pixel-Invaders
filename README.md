@@ -51,7 +51,7 @@ ssh -L 8080:127.0.0.1:8080 your-docker-host
 docker compose up -d --build
 # or manually:
 docker build -t pixel-invaders:1.1.0 .
-docker run -d --name pixel-invaders -p 127.0.0.1:8080:80 pixel-invaders:1.1.0
+docker run -d --name pixel-invaders -p 127.0.0.1:8080:8080 pixel-invaders:1.1.0
 ```
 
 The compose file binds to `127.0.0.1` only. If you deploy via Portainer, keep
@@ -129,7 +129,7 @@ src/
   collision.js      AABB helpers (bunkers do per-pixel erosion themselves)
   panel.js          settings control panel (DOM overlay)
 environment.yml     conda env for the dev serve (python http.server)
-Dockerfile          nginx:alpine static-serve image
+Dockerfile          nginx-unprivileged static-serve image
 docker-compose.yml  loopback-bound service for Portainer / compose
 LICENSE             MIT
 DISCLAIMER.md       IP / trademark notice
